@@ -206,7 +206,7 @@ Admin-Dashboard/
 ### Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Mohamed-Ali-Developer/Products-Dashboard.git
 cd Admin-Dashboard
 ```
 
